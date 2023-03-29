@@ -6,12 +6,11 @@ Below you can find instructions on how to display the HTML file by having access
 (aplicable for all HTML files):
 
 ## 1.use https://raw.githack.com/ website 
- change [https://**github.com**/NoraKacenova/Html/blob/main/html%20file/html.html](https://**github.com**/NoraKacenova/Html/blob/main/html%20file/html.html)
-
- to [https://**raw.githack.com**/NoraKacenova/Html/main/html%20file/html.html](https://**raw.githack.com**/NoraKacenova/Html/main/html%20file/html.html)
+ change https://raw.githubusercontent.com/NoraKacenova/Html/main/html.html
+ to https://raw.githack.com/NoraKacenova/Html/main/html.html
 
 ## 2.copy the URL of the index.html file 
- (https://github.com/NoraKacenova/Html/blob/main/html%20file/html.html)
+ https://raw.githubusercontent.com/NoraKacenova/Html/main/html.html
  or equivalent while you preview the source in GitHub, visit http://htmlpreview.github.io/ and paste the URL in the field. 
 
 ## 3.use GitHub Renderer
